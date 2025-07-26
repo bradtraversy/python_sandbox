@@ -65,3 +65,6 @@ if x is y:
 # is not
 if x is not y:
   print(x is not y)
+
+# Ternary Operator
+print(f'{x} is greater than {y}') if x>y else print(f'{y} is greater than {x}')
